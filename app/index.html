@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Ledger — The Rivera household budget · November 2026</title>
+<meta name="description" content="Home Ledger: the Rivera household's budget for November 2026 — income, spending, bills, savings goals and reports, all added up from the household's own transactions.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-name"><a href="#/overview">Home Ledger</a></span>
+      <span class="brand-tag">The Rivera household &middot; November 2026</span>
+      <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+    <nav id="site-nav" aria-label="Sections">
+      <a class="nav-link" href="#/overview">Overview</a>
+      <a class="nav-link" href="#/budget">Budget</a>
+      <a class="nav-link" href="#/transactions">Transactions</a>
+      <a class="nav-link" href="#/bills">Bills &amp; subscriptions</a>
+      <a class="nav-link" href="#/goals">Savings goals</a>
+      <a class="nav-link" href="#/reports">Reports</a>
+      <a class="nav-link" href="#/about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="view" aria-live="polite">
+  <noscript><p>Home Ledger needs JavaScript to add up the household's budget.
+  Please enable JavaScript and reload the page.</p></noscript>
+</main>
+
+<footer class="site-footer">
+  <p>Home Ledger is a demo budget site for a fictional household. Every figure on
+  these pages is added up from the Rivera family's own November transactions —
+  see <a href="#/about">About</a> for how the numbers are calculated.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
